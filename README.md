@@ -35,9 +35,9 @@ Predict on test data, plot actual vs. predicted prices.
 
 ## PROGRAM
 
-### Name: Nevathitha N
+### Name: HARSHUL SL
 
-### Register Number:212224230185
+### Register Number:212224230090
 
 ```python
 import torch
